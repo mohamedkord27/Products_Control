@@ -2,11 +2,11 @@ import ProdcutCard from "./components/ProdcutCard";
 import Modal from "./components/ui/Modal";
 import Button from "./components/ui/Button";
 import Input from "./components/ui/Input";
-import { categories, colors, productList } from "./data";
+import { colors, productList } from "./data";
 import { formInputsList } from "./data";
 import { useState } from "react";
 import type { ChangeEvent, FormEvent } from "react";
-import { Label } from "@headlessui/react";
+
 import type { IProduct } from "./interfaces";
 import { productValidation } from "./validation/productValidation";
 import ErrorMessage from "./components/ErrorMessage";
